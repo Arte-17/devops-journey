@@ -1,29 +1,22 @@
 # DevOps Journey
 
-My name is Abdulrahman Arte. I have a background in IT, and this repo documents my journey into becoming a DevOps engineer. Everything here is written by me as I learn it: notes, scripts, and the mistakes I made along the way.
+My name is Abdulrahman Arte. I have a background in IT, and this repo documents my journey into becoming a DevOps engineer: notes, scripts, and the mistakes I made along the way.
 
-## Current Status
-Linux ✅ → **Bash scripting** (all videos + capstone done, assignment challenges in progress) → Git next
+## Where I'm at
+| Module | Status | Where to look |
+|---|---|---|
+| Linux | ✅ Done | [`linux/`](linux) |
+| Bash | ✅ Done | [`bash/`](bash) |
+| Git & GitHub | ✅ Done | [`git/`](git) |
+| Networking | ✅ Done | |
+| Docker | 🔨 In progress | [docker-learning](https://github.com/Arte-17/docker-learning) |
+| AWS | Next | |
+| Terraform, CI/CD, ECS project, Kubernetes | Later | |
 
-## Modules
-- ✅ Linux Fundamentals
-- → Bash Scripting
-- Git & GitHub
-- Networking
-- Docker
-- AWS
-- Terraform
-- CI/CD (GitHub Actions)
-- Kubernetes
-- Projects: the ECS project (Docker + AWS + Terraform + CI/CD)
-
-## What's in here
-| Folder | What it is |
-|---|---|
-| `linux/` | My Linux cheatsheet, a quick reference, the slip-ups I kept making, what Bandit taught me, and 5 troubleshooting scenarios with how I'd talk through each one in an interview |
-| `bash/` | My Bash scripts, from `hello.sh` to a full log report tool. See [`bash/README.md`](bash/README.md) for what each one does |
-| `bash/hub/` | The course's Bash assignment challenges |
-| `bash/practice/` | Earlier versions and rebuilds. I rebuild scripts from a blank file until I can write them without help |
+## Start here
+- **[visitor-counter](https://github.com/Arte-17/docker-learning/tree/main/visitor-counter)**: a website and Redis running together with Docker Compose, with storage that survives when the containers are replaced.
+- **[`logreport.sh`](bash/logreport.sh)**: my Bash capstone, a report on any log file.
+- **[Troubleshooting scenarios](linux/scenarios.md)**: 5 server problems and how I'd work through each one.
 
 ## Scripts I'm most proud of
 - **`logreport.sh`**: my Bash capstone. Give it any log file and it builds a report: checks the file exists, counts the requests, shows the top 3 IPs hitting the server, and stamps who ran it and when. I save the report with `>` and fingerprint it with `sha256sum`, so it can be attached to a ticket and nobody can quietly edit it.
@@ -41,4 +34,4 @@ Linux ✅ → **Bash scripting** (all videos + capstone done, assignment challen
 - **Knowing the pieces isn't the same as knowing which one to use.** The hardest part of scripting for me is reading a task in plain English and picking the right tool: "every line in a file" means a `while read` loop, "the same check on lots of things" means a function.
 
 ## Next Steps
-Finish the Bash assignment challenges, then move on to Git and Networking.
+Finish Docker, then move on to AWS.
